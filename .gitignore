@@ -1,0 +1,57 @@
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Виртуальные окружения
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================================
+# PyInstaller
+# ==========================================
+# Папка build содержит временные файлы сборки
+build/
+# Файлы спецификаций
+*.spec
+
+# ВАЖНО: Папка dist/ НЕ игнорируется, 
+# так как вы хотите хранить Garmon.exe в репозитории.
+
+# ==========================================
+# Редакторы и IDE
+# ==========================================
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ==========================================
+# Операционная система (Windows/macOS)
+# ==========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
